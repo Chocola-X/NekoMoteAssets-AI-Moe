@@ -1,0 +1,56 @@
+{
+  "chatgpt.png": {
+    "en": "Moonlit terrace",
+    "zh-CN": "月下露台",
+    "zh-TW": "月下露臺",
+    "ja": "月夜のテラス"
+  },
+  "claude.png": {
+    "en": "Sunlit conservatory",
+    "zh-CN": "暖阳花房",
+    "zh-TW": "暖陽花房",
+    "ja": "陽だまりの温室"
+  },
+  "deepseek.png": {
+    "en": "Ocean depths",
+    "zh-CN": "深海庭院",
+    "zh-TW": "深海庭院",
+    "ja": "深海の庭"
+  },
+  "glm.png": {
+    "en": "Midnight hall",
+    "zh-CN": "月夜长厅",
+    "zh-TW": "月夜長廳",
+    "ja": "月夜の広間"
+  },
+  "gemini.png": {
+    "en": "Starry night",
+    "zh-CN": "星夜花园",
+    "zh-TW": "星夜花園",
+    "ja": "星夜の庭"
+  },
+  "grok.png": {
+    "en": "Crimson castle",
+    "zh-CN": "绯月城堡",
+    "zh-TW": "緋月城堡",
+    "ja": "緋月の城"
+  },
+  "kimi.png": {
+    "en": "Celestial observatory",
+    "zh-CN": "星空观测台",
+    "zh-TW": "星空觀測臺",
+    "ja": "星空の観測所"
+  },
+  "minimax.png": {
+    "en": "Afternoon campus",
+    "zh-CN": "午后校园",
+    "zh-TW": "午後校園",
+    "ja": "午後のキャンパス"
+  },
+  "qwen.png": {
+    "en": "Wisteria pavilion",
+    "zh-CN": "紫藤水榭",
+    "zh-TW": "紫藤水榭",
+    "ja": "藤の東屋"
+  }
+}

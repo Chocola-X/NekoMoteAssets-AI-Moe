@@ -1,0 +1,56 @@
+{
+  "ChatGPT/frost": {
+    "en": "Frost Moon Gown",
+    "zh-CN": "霜月礼服",
+    "zh-TW": "霜月禮服",
+    "ja": "霜月のドレス"
+  },
+  "Claude/sunflower": {
+    "en": "Sunflower Gown",
+    "zh-CN": "向日葵礼服",
+    "zh-TW": "向日葵禮服",
+    "ja": "ひまわりのドレス"
+  },
+  "DeepSeek/tide": {
+    "en": "Tidal Maid",
+    "zh-CN": "潮汐女仆装",
+    "zh-TW": "潮汐女僕裝",
+    "ja": "潮騒のメイド服"
+  },
+  "GLM/gothic": {
+    "en": "Gothic Maid",
+    "zh-CN": "哥特女仆装",
+    "zh-TW": "哥德女僕裝",
+    "ja": "ゴシックメイド服"
+  },
+  "Gemini/twin-stars": {
+    "en": "Twin Stars",
+    "zh-CN": "双星装",
+    "zh-TW": "雙星裝",
+    "ja": "双星の衣装"
+  },
+  "Grok/crimson": {
+    "en": "Crimson Moon Gown",
+    "zh-CN": "绯月礼服",
+    "zh-TW": "緋月禮服",
+    "ja": "緋月のドレス"
+  },
+  "Kimi/nocturne": {
+    "en": "Nocturne Gown",
+    "zh-CN": "夜曲礼服",
+    "zh-TW": "夜曲禮服",
+    "ja": "夜想曲のドレス"
+  },
+  "MiniMax/campus": {
+    "en": "Campus Plaid",
+    "zh-CN": "校园格裙",
+    "zh-TW": "校園格裙",
+    "ja": "チェックの制服"
+  },
+  "Qwen/wisteria": {
+    "en": "Wisteria Dress",
+    "zh-CN": "紫藤长裙",
+    "zh-TW": "紫藤長裙",
+    "ja": "藤のロングドレス"
+  }
+}
