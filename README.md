@@ -2,6 +2,9 @@
 
 这是为 [NekoMote](https://github.com/Chocola-X/NekoMote) 制作的实验性动态立绘资产包。包里有 **9 位 AI 娘，每位一套全身造型，另附 9 张静态背景**。角色会播放待机动画、跟随指针改变视线，并在点击不同部位时做出动作。没有语音或对话，播放时无需连接 AI 服务。
 
+<img width="1920" height="1080" alt="AI-Moe-showcase" src="https://github.com/user-attachments/assets/61d9982e-f532-485d-89e5-83a51ec64207" />
+
+
 这个实验想回答两个问题。
 
 - **引擎能做到什么？** 直接按 NekoMote 的模型格式制作全身立绘，看看它如何处理表情、发丝和衣物的摆动、图层遮挡，以及随身体移动的触摸区域。
